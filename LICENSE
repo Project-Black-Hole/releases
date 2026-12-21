@@ -1,11 +1,12 @@
 EVENT HORIZON BETA LICENSE
 
-License version 2, 29 October 2026.
+License version 3, 11 December 2026.
 
 Copyright (c) 2026 F7Spicy. All rights reserved.
 
 This license covers the published builds of Event Horizon: the setup files
-and disk images, the app they install, and its updates (together, "the
+and disk images, the app they install, the headless host's setup files and
+packages and the programs they install, and their updates (together, "the
 Software"). It does not cover the parts made by others that are listed in
 THIRD-PARTY-NOTICES.md: each of those keeps its own license, and nothing in
 this license limits what that license allows (section 10).
@@ -70,5 +71,10 @@ not agree, do not install or use it.
 
 10. Parts made by others. The Software includes open-source components
     under their own licenses, listed in THIRD-PARTY-NOTICES.md (in the app:
-    Settings > About). Those licenses apply to those components, and
-    nothing in this license restricts what they allow.
+    Settings > About; beside the headless host's programs). Microsoft's
+    redistributable files named in THIRD-PARTY-NOTICES.md (the Visual C++
+    runtime and the WebView2 bootstrapper) are licensed to you only for use
+    with the Software. You may not copy, distribute, reverse engineer,
+    decompile or disassemble them, except as the law or Microsoft's own
+    terms allow. Those licenses apply to those components, and nothing in
+    this license restricts what they allow.
